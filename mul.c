@@ -6,6 +6,7 @@
 
 int main()
 {
+    
  int a;
  int b;
  int c;
@@ -16,5 +17,6 @@ int main()
  c = (a*b);
  printf("the multiplication of %d and %d is = %d",a,b,c);
  return 0;
+
 }
 //end of main
