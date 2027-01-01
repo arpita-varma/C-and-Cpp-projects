@@ -22,7 +22,7 @@ int main()
  scanf("%f",&r);
  printf("Enter Amount of Time (in years): ");
  scanf("%f",&t);
- printf("Enter number of times interest is compounded in 1 year: ");
+ printf("Enter number of times interest is compounded in 1 years: ");
  scanf("%d",&n);
  div=(float)r/(n*100);
  sum= (1+div);
